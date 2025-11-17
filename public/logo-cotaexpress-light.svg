@@ -1,0 +1,10 @@
+<svg width="280" height="70" viewBox="0 0 280 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M25 35 C40 5, 70 5, 85 35 C70 65, 40 65, 25 35 Z" stroke="#FFFFFF" stroke-width="6"
+        fill="none" />
+    <path d="M55 20 L75 35 L55 50" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"
+        stroke-linejoin="round" />
+    <text x="105" y="43" font-family="Inter, sans-serif" font-weight="700" font-size="26"
+        fill="#FFFFFF">Cota</text>
+    <text x="165" y="43" font-family="Inter, sans-serif" font-weight="500" font-size="26"
+        fill="#FFFFFF" font-style="italic">Express</text>
+</svg>

@@ -1,26 +1,16 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-brand-primary: #0B1C3D; /* Azul Marinho institucional */
+  --color-brand-accent: #2F6FED;  /* Azul Tech CTA */
+  --color-brand-ice: #F3F6F9;     /* Fundo seções claras */
+  --color-text-muted: #6B7280;    /* Texto secundário */
+
+  --color-success: #10B981;       /* Verde de confirmação */
+  --color-promo: #FF8A00;         /* Laranja Comercial (🔥 badges / CTAs secundários) */
+
+  /* para compatibilidade com estilos que já existiam */
+  --color-white: #ffffff;
+  --color-black: #0F0F0F;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
